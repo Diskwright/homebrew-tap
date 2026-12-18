@@ -5,7 +5,7 @@ Official Homebrew tap for [DiskWright](https://diskwright.com) — native macOS 
 ## Install
 
 ```bash
-brew install --cask majbbtech/tap/diskwright
+brew install --cask diskwright/tap/diskwright
 ```
 
 This installs **DiskWright.app** into `/Applications` and links the bundled `diskwright` CLI & local MCP server onto your `PATH`:
@@ -21,5 +21,5 @@ diskwright explain ~/Library/Developer/Xcode/DerivedData
 ## Upgrade
 
 ```bash
-brew upgrade --cask majbbtech/tap/diskwright
+brew upgrade --cask diskwright/tap/diskwright
 ```
