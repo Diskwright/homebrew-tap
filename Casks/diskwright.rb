@@ -1,6 +1,6 @@
 cask "diskwright" do
-  version "1.14.0"
-  sha256 "70e765abc21a560bde651ee77a74be6b93c83c61187bdf94ee2844c3ef59d4cc"
+  version "1.15.0"
+  sha256 "cdf56b9cfe8fa34e3a8dbed2bcda0dc788bb4225dfc2e0d549b926080111531c"
 
   url "https://license.diskwright.com/downloads/#{version}/DiskWright-#{version}.dmg",
       verified: "license.diskwright.com/downloads/"
